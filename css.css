@@ -1,0 +1,137 @@
+@keyframes subida {
+    from{
+
+        opacity:0;
+
+        transform: rotateZ(-100deg) translateY(100px);
+
+    }
+    to{
+
+        opacity:1;
+
+    }
+    
+}
+@keyframes movimiento {
+
+    from{
+
+        transform: rotateZ(180deg) translateX(10px);
+
+    }
+    to{
+
+
+
+    }
+    
+}
+@keyframes baco {
+
+    from{
+
+        background-color:black;
+
+    }
+    to{
+
+        background-color: blueviolet;
+
+    }
+    
+}
+html{
+
+    scroll-behavior: smooth;
+
+}
+body{
+
+    animation:baco linear;
+
+    animation-timeline:view();
+
+    overflow: scroll;
+    
+    color: rgb(0, 0, 0);
+
+}
+.butonn img{
+    bottom:0;
+
+    right:0;
+
+    background-color:transparent;
+
+    border-color:transparent;
+
+    position:fixed;
+
+    animation: subida linear;
+
+    animation-timeline:view();
+
+}
+header{
+
+    background-color: aquamarine;
+
+    text-align: center;
+    
+    font-size:50px;
+
+}
+.muchas1{
+
+    background-color: blueviolet;
+
+    max-width:300px;
+
+    font-size:50px;
+    
+    position:sticky;
+
+}
+.i1{
+    
+    margin-left:50px;
+
+    margin-right:50px;
+
+    margin-top:50px;
+
+    background-color:rgb(255, 255, 255);
+
+    padding:10px;
+
+    border-radius:30px;
+
+    padding-bottom:50px;
+
+    text-align: center;
+
+}
+img{
+
+    border-radius:30px;
+
+}
+button.vermas{
+
+    transition: all 2s ;
+
+    border-radius:80px;
+
+    background-color:white;
+
+    color:black;
+
+}
+button.vermas:active{
+
+    color:white;
+
+    background-color:black;
+
+}
